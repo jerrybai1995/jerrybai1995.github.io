@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en" class="antialiased">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Work — Shaojie Bai</title>
+  <meta name="description" content="Selected papers by Shaojie Bai on sequence models, deep equilibrium models, and perception." />
+  <meta name="theme-color" content="#f4f0e6" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,550;0,6..72,650;1,6..72,400&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;1,400&display=swap" />
+  <link rel="stylesheet" href="/assets/site.css" />
+</head>
+<body class="bg-paper font-sans text-ink">
+  <div class="min-h-screen">
+    <a href="#content" class="sr-only focus:not-sr-only focus:absolute focus:top-3 focus:left-3 focus:z-50 focus:bg-ink focus:px-3 focus:py-2 focus:text-paper">Skip to content</a>
+    <header class="sticky top-0 z-40 border-b border-line bg-paper/90 backdrop-blur-md">
+      <div class="mx-auto flex h-16 max-w-5xl items-center justify-between px-5">
+        <a href="/" class="group flex items-baseline gap-2">
+          <span class="font-serif text-lg font-medium tracking-tight">Shaojie Bai</span>
+          <span class="hidden text-sm text-faint sm:inline">白绍杰</span>
+        </a>
+        <nav class="hidden items-center gap-7 md:flex" aria-label="Primary">
+          <a href="/#about" class="text-sm text-muted hover:text-ink">About</a>
+          <a href="/research/" class="text-sm font-medium text-ink">Work</a>
+          <a href="/laifu/" class="text-sm text-muted hover:text-ink">Laifu</a>
+          <a href="/#elsewhere" class="text-sm text-muted hover:text-ink">Elsewhere</a>
+        </nav>
+        <button type="button" id="menu-btn" class="grid h-11 w-11 place-items-center md:hidden" aria-expanded="false" aria-label="Open menu">
+          <span id="icon-open"><svg class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16"/><path d="M4 6h16"/><path d="M4 18h16"/></svg></span>
+          <span id="icon-close" class="hidden"><svg class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></span>
+        </button>
+      </div>
+      <nav id="mobile-nav" class="hidden border-t border-line px-5 py-2 md:hidden" aria-label="Mobile">
+        <a href="/#about" class="flex h-11 items-center text-base text-ink">About</a>
+        <a href="/research/" class="flex h-11 items-center text-base text-ink">Work</a>
+        <a href="/laifu/" class="flex h-11 items-center text-base text-ink">Laifu</a>
+        <a href="/#elsewhere" class="flex h-11 items-center text-base text-ink">Elsewhere</a>
+      </nav>
+    </header>
+    <main id="content">
+      <div class="mx-auto max-w-5xl px-5 pt-14 pb-20 md:pt-20">
+        <p class="font-mono text-xs tracking-widest text-ember uppercase">Work</p>
+        <h1 class="mt-3 max-w-2xl font-serif text-4xl font-medium tracking-tight text-balance md:text-5xl">Sequence models, equilibria, and people.</h1>
+        <p class="mt-4 max-w-2xl text-lg leading-relaxed text-pretty text-muted">A short list, not an exhaustive one. The full record is on <a class="text-ember underline decoration-ember/30 underline-offset-4" href="https://scholar.google.com/citations?user=DLVP3PcAAAAJ&hl=en" target="_blank" rel="noreferrer">Google Scholar</a>. Code for the CMU-era projects lives with LocusLab.</p>
+        <div class="mt-8 flex flex-wrap gap-2" role="tablist" aria-label="Filter by area">
+          <button type="button" role="tab" data-filter="All" aria-selected="true" class="h-10 bg-ink px-3 text-sm text-paper">All</button><button type="button" role="tab" data-filter="Sequence" aria-selected="false" class="h-10 border border-line bg-card px-3 text-sm text-muted hover:text-ink">Sequence</button><button type="button" role="tab" data-filter="Equilibrium" aria-selected="false" class="h-10 border border-line bg-card px-3 text-sm text-muted hover:text-ink">Equilibrium</button><button type="button" role="tab" data-filter="Perception" aria-selected="false" class="h-10 border border-line bg-card px-3 text-sm text-muted hover:text-ink">Perception</button>
+        </div>
+        <ul class="mt-6 border-t border-line" id="papers">
+          <li data-area="Perception" class="grid gap-3 border-b border-line py-6 md:grid-cols-[4.5rem_minmax(0,1fr)] md:gap-8">
+              <p class="font-mono text-sm text-faint">2025</p>
+              <div>
+                <div class="flex flex-wrap items-center gap-2">
+                  <span class="bg-paper-2 px-2 py-0.5 font-mono text-xs text-muted">Perception</span>
+                  <span class="text-sm text-faint">CVPR 2025</span>
+                </div>
+                <h2 class="mt-2 font-serif text-2xl font-medium text-balance">REWIND: Real-Time Egocentric Whole-Body Motion Diffusion with Exemplar-Based Identity Conditioning</h2>
+                <p class="mt-2 max-w-2xl text-sm leading-relaxed text-pretty text-muted">One-step diffusion for real-time whole-body motion from egocentric images.</p>
+                <p class="mt-3 flex flex-wrap gap-4 text-sm"><a href="https://arxiv.org/abs/2504.04956" target="_blank" rel="noreferrer" class="inline-flex items-center gap-1 text-ember">Paper<svg class="size-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
+              </div>
+            </li><li data-area="Perception" class="grid gap-3 border-b border-line py-6 md:grid-cols-[4.5rem_minmax(0,1fr)] md:gap-8">
+              <p class="font-mono text-sm text-faint">2024</p>
+              <div>
+                <div class="flex flex-wrap items-center gap-2">
+                  <span class="bg-paper-2 px-2 py-0.5 font-mono text-xs text-muted">Perception</span>
+                  <span class="text-sm text-faint">arXiv 2024</span>
+                </div>
+                <h2 class="mt-2 font-serif text-2xl font-medium text-balance">Universal Facial Encoding of Codec Avatars from VR Headsets</h2>
+                <p class="mt-2 max-w-2xl text-sm leading-relaxed text-pretty text-muted">Real-time facial animation from headset sensors, covering both extreme and subtle expressions.</p>
+                <p class="mt-3 flex flex-wrap gap-4 text-sm"><a href="https://arxiv.org/abs/2407.13038" target="_blank" rel="noreferrer" class="inline-flex items-center gap-1 text-ember">Paper<svg class="size-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
+              </div>
+            </li><li data-area="Equilibrium" class="grid gap-3 border-b border-line py-6 md:grid-cols-[4.5rem_minmax(0,1fr)] md:gap-8">
+              <p class="font-mono text-sm text-faint">2022</p>
+              <div>
+                <div class="flex flex-wrap items-center gap-2">
+                  <span class="bg-paper-2 px-2 py-0.5 font-mono text-xs text-muted">Equilibrium</span>
+                  <span class="text-sm text-faint">CVPR 2022</span>
+                </div>
+                <h2 class="mt-2 font-serif text-2xl font-medium text-balance">Deep Equilibrium Optical Flow Estimation</h2>
+                <p class="mt-2 max-w-2xl text-sm leading-relaxed text-pretty text-muted">Implicit-depth equilibrium models applied to optical flow.</p>
+                <p class="mt-3 flex flex-wrap gap-4 text-sm"><a href="https://arxiv.org/abs/2204.08442" target="_blank" rel="noreferrer" class="inline-flex items-center gap-1 text-ember">Paper<svg class="size-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
+              </div>
+            </li><li data-area="Equilibrium" class="grid gap-3 border-b border-line py-6 md:grid-cols-[4.5rem_minmax(0,1fr)] md:gap-8">
+              <p class="font-mono text-sm text-faint">2021</p>
+              <div>
+                <div class="flex flex-wrap items-center gap-2">
+                  <span class="bg-paper-2 px-2 py-0.5 font-mono text-xs text-muted">Equilibrium</span>
+                  <span class="text-sm text-faint">ICML 2021</span>
+                </div>
+                <h2 class="mt-2 font-serif text-2xl font-medium text-balance">Stabilizing Equilibrium Models by Jacobian Regularization</h2>
+                <p class="mt-2 max-w-2xl text-sm leading-relaxed text-pretty text-muted">A practical regularizer that keeps implicit models well-behaved at scale.</p>
+                <p class="mt-3 flex flex-wrap gap-4 text-sm"><a href="https://arxiv.org/abs/2106.14342" target="_blank" rel="noreferrer" class="inline-flex items-center gap-1 text-ember">Paper<svg class="size-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
+              </div>
+            </li><li data-area="Equilibrium" class="grid gap-3 border-b border-line py-6 md:grid-cols-[4.5rem_minmax(0,1fr)] md:gap-8">
+              <p class="font-mono text-sm text-faint">2020</p>
+              <div>
+                <div class="flex flex-wrap items-center gap-2">
+                  <span class="bg-paper-2 px-2 py-0.5 font-mono text-xs text-muted">Equilibrium</span>
+                  <span class="text-sm text-faint">NeurIPS 2020 · Oral</span>
+                </div>
+                <h2 class="mt-2 font-serif text-2xl font-medium text-balance">Multiscale Deep Equilibrium Models</h2>
+                <p class="mt-2 max-w-2xl text-sm leading-relaxed text-pretty text-muted">Equilibrium models at vision scale, matching competitive explicit architectures with a single implicit layer.</p>
+                <p class="mt-3 flex flex-wrap gap-4 text-sm"><a href="https://arxiv.org/abs/2006.08656" target="_blank" rel="noreferrer" class="inline-flex items-center gap-1 text-ember">Paper<svg class="size-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a><a href="https://github.com/locuslab/mdeq" target="_blank" rel="noreferrer" class="inline-flex items-center gap-1 text-ember">Code<svg class="size-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
+              </div>
+            </li><li data-area="Equilibrium" class="grid gap-3 border-b border-line py-6 md:grid-cols-[4.5rem_minmax(0,1fr)] md:gap-8">
+              <p class="font-mono text-sm text-faint">2019</p>
+              <div>
+                <div class="flex flex-wrap items-center gap-2">
+                  <span class="bg-paper-2 px-2 py-0.5 font-mono text-xs text-muted">Equilibrium</span>
+                  <span class="text-sm text-faint">NeurIPS 2019 · Spotlight</span>
+                </div>
+                <h2 class="mt-2 font-serif text-2xl font-medium text-balance">Deep Equilibrium Models</h2>
+                <p class="mt-2 max-w-2xl text-sm leading-relaxed text-pretty text-muted">Treat a deep network as a fixed point. Solve the equilibrium directly and backpropagate with constant memory.</p>
+                <p class="mt-3 flex flex-wrap gap-4 text-sm"><a href="https://arxiv.org/abs/1909.01377" target="_blank" rel="noreferrer" class="inline-flex items-center gap-1 text-ember">Paper<svg class="size-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a><a href="https://github.com/locuslab/deq" target="_blank" rel="noreferrer" class="inline-flex items-center gap-1 text-ember">Code<svg class="size-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
+              </div>
+            </li><li data-area="Perception" class="grid gap-3 border-b border-line py-6 md:grid-cols-[4.5rem_minmax(0,1fr)] md:gap-8">
+              <p class="font-mono text-sm text-faint">2019</p>
+              <div>
+                <div class="flex flex-wrap items-center gap-2">
+                  <span class="bg-paper-2 px-2 py-0.5 font-mono text-xs text-muted">Perception</span>
+                  <span class="text-sm text-faint">ACL 2019</span>
+                </div>
+                <h2 class="mt-2 font-serif text-2xl font-medium text-balance">Multimodal Transformer for Unaligned Multimodal Language Sequences</h2>
+                <p class="mt-2 max-w-2xl text-sm leading-relaxed text-pretty text-muted">Cross-modal attention for language, vision, and audio that are not pre-aligned.</p>
+                <p class="mt-3 flex flex-wrap gap-4 text-sm"><a href="https://arxiv.org/abs/1906.00295" target="_blank" rel="noreferrer" class="inline-flex items-center gap-1 text-ember">Paper<svg class="size-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a><a href="https://github.com/yaohungt/Multimodal-Transformer" target="_blank" rel="noreferrer" class="inline-flex items-center gap-1 text-ember">Code<svg class="size-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
+              </div>
+            </li><li data-area="Sequence" class="grid gap-3 border-b border-line py-6 md:grid-cols-[4.5rem_minmax(0,1fr)] md:gap-8">
+              <p class="font-mono text-sm text-faint">2019</p>
+              <div>
+                <div class="flex flex-wrap items-center gap-2">
+                  <span class="bg-paper-2 px-2 py-0.5 font-mono text-xs text-muted">Sequence</span>
+                  <span class="text-sm text-faint">ICLR 2019</span>
+                </div>
+                <h2 class="mt-2 font-serif text-2xl font-medium text-balance">Trellis Networks for Sequence Modeling</h2>
+                <p class="mt-2 max-w-2xl text-sm leading-relaxed text-pretty text-muted">A weight-tied temporal architecture that bridges convolutional and recurrent sequence models.</p>
+                <p class="mt-3 flex flex-wrap gap-4 text-sm"><a href="https://arxiv.org/abs/1810.06682" target="_blank" rel="noreferrer" class="inline-flex items-center gap-1 text-ember">Paper<svg class="size-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a><a href="https://github.com/locuslab/trellisnet" target="_blank" rel="noreferrer" class="inline-flex items-center gap-1 text-ember">Code<svg class="size-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
+              </div>
+            </li><li data-area="Sequence" class="grid gap-3 border-b border-line py-6 md:grid-cols-[4.5rem_minmax(0,1fr)] md:gap-8">
+              <p class="font-mono text-sm text-faint">2018</p>
+              <div>
+                <div class="flex flex-wrap items-center gap-2">
+                  <span class="bg-paper-2 px-2 py-0.5 font-mono text-xs text-muted">Sequence</span>
+                  <span class="text-sm text-faint">arXiv 2018</span>
+                </div>
+                <h2 class="mt-2 font-serif text-2xl font-medium text-balance">An Empirical Evaluation of Generic Convolutional and Recurrent Networks for Sequence Modeling</h2>
+                <p class="mt-2 max-w-2xl text-sm leading-relaxed text-pretty text-muted">The temporal convolutional network study. A simple convnet is a strong, often better, sequence baseline.</p>
+                <p class="mt-3 flex flex-wrap gap-4 text-sm"><a href="https://arxiv.org/abs/1803.01271" target="_blank" rel="noreferrer" class="inline-flex items-center gap-1 text-ember">Paper<svg class="size-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a><a href="https://github.com/locuslab/TCN" target="_blank" rel="noreferrer" class="inline-flex items-center gap-1 text-ember">Code<svg class="size-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
+              </div>
+            </li>
+        </ul>
+      </div></main>
+    <footer class="border-t border-line">
+      <div class="mx-auto flex max-w-5xl flex-col gap-3 px-5 py-10 text-sm text-muted sm:flex-row sm:items-center sm:justify-between">
+        <p>© 2026 Shaojie Bai</p>
+        <p class="flex flex-wrap gap-x-4 gap-y-1">
+          <a class="hover:text-ink" href="https://x.com/shaojieb">X</a>
+          <a class="hover:text-ink" href="https://github.com/jerrybai1995">GitHub</a>
+          <a class="hover:text-ink" href="https://scholar.google.com/citations?user=DLVP3PcAAAAJ&hl=en">Scholar</a>
+          <a class="hover:text-ink" href="https://shaojieb.github.io">Earlier site</a>
+        </p>
+      </div>
+    </footer>
+  </div>
+  <script src="/assets/site.js"></script>
+</body>
+</html>
